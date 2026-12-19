@@ -1,6 +1,9 @@
 # ESP32
 
-El ESP32 es un microcontrolador barato con **WiFi y Bluetooth**. Se programa con el mismo IDE de Arduino, así que todo lo que aprendiste en la sección de [Arduino](../arduino/README.md) te sirve aquí.
+El ESP32 es un microcontrolador barato con **WiFi y Bluetooth**. Puedes programarlo de dos formas:
+
+- **Con el IDE de Arduino (C++)**: todo lo que aprendiste en la sección de [Arduino](../arduino/README.md) te sirve aquí. Es lo que explica esta página.
+- **Con MicroPython (Python)**: ideal si ya sabes Python o vienes de la Raspberry Pi. 👉 Consulta [ESP32 con MicroPython](micropython/README.md).
 
 ## Preparación (una sola vez)
 
@@ -39,6 +42,8 @@ El ESP32 es un microcontrolador barato con **WiFi y Bluetooth**. Se programa con
 | 02 | [Escanear WiFi](02-escanear-wifi) | Solo la placa | Usar la librería `WiFi` |
 | 03 | [Servidor web con LED](03-servidor-web-led) | LED + 220 Ω (opcional) | Conectarse a tu WiFi y crear una página web |
 | 04 | [Sensor en la web](04-sensor-web) | DHT11/DHT22 | Mostrar datos de un sensor en el móvil |
+
+¿Prefieres Python? Los mismos proyectos (y alguno más) están en [MicroPython](micropython/README.md).
 
 ## Sobre las contraseñas WiFi
 

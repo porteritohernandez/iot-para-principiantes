@@ -16,7 +16,7 @@ Las tres placas son muy distintas. Esta tabla te ayuda a decidir.
 ## Recomendaciones
 
 - **Nunca has tocado electrónica** → empieza con **Arduino UNO**. Es la placa más tolerante a errores (5 V), con más tutoriales y la más fácil de usar.
-- **Quieres un proyecto conectado** (enviar datos a internet, controlar algo desde el móvil) → **ESP32**. Es barato y se programa igual que un Arduino.
+- **Quieres un proyecto conectado** (enviar datos a internet, controlar algo desde el móvil) → **ESP32**. Es barato y se programa igual que un Arduino, o en Python con [MicroPython](../esp32/micropython/README.md).
 - **Necesitas una pantalla, cámara, base de datos o un servidor web completo** → **Raspberry Pi**.
 - **Proyecto real a pilas** → ESP32 (por el modo de bajo consumo).
 

@@ -11,7 +11,7 @@ Todo está escrito en español, con comentarios línea por línea, para que enti
 | Placa | Ideal para | Lenguaje | Guía |
 |-------|------------|----------|------|
 | **Arduino UNO / Nano** | Aprender electrónica básica, sensores y motores | C/C++ (Arduino) | [arduino/](arduino/README.md) |
-| **ESP32** | Proyectos con WiFi y Bluetooth (IoT de verdad) | C/C++ (Arduino) | [esp32/](esp32/README.md) |
+| **ESP32** | Proyectos con WiFi y Bluetooth (IoT de verdad) | C/C++ (Arduino) o MicroPython | [esp32/](esp32/README.md) · [MicroPython](esp32/micropython/README.md) |
 | **Raspberry Pi** | Un mini-ordenador con Linux: servidores, cámaras, Python | Python | [raspberry-pi/](raspberry-pi/README.md) |
 
 3. Sigue los ejemplos **en orden**: cada uno introduce una idea nueva sobre el anterior.
@@ -39,6 +39,17 @@ Todo está escrito en español, con comentarios línea por línea, para que enti
 | 02 | [Escanear WiFi](esp32/02-escanear-wifi) | Usar la radio WiFi |
 | 03 | [Servidor web con LED](esp32/03-servidor-web-led) | Controlar un LED desde el móvil |
 | 04 | [Sensor en la web](esp32/04-sensor-web) | Mostrar temperatura en una página web |
+
+### ESP32 con MicroPython
+| # | Ejemplo | Aprendes |
+|---|---------|----------|
+| 01 | [Blink](esp32/micropython/01_blink.py) | Instalar MicroPython con Thonny, `machine.Pin` |
+| 02 | [Botón](esp32/micropython/02_boton.py) | Entradas e interrupciones con el botón BOOT |
+| 03 | [Potenciómetro + PWM](esp32/micropython/03_potenciometro_pwm.py) | `ADC` y `PWM` |
+| 04 | [Escanear WiFi](esp32/micropython/04_escanear_wifi.py) | Módulo `network` |
+| 05 | [Sensor DHT](esp32/micropython/05_sensor_dht.py) | Módulo `dht` y gestión de errores |
+| 06 | [Servidor web con LED](esp32/micropython/06_servidor_web_led.py) | Servidor web con `socket` |
+| 07 | [Sensor en la web](esp32/micropython/07_sensor_web.py) | Página web y JSON con datos del sensor |
 
 ### Raspberry Pi
 | # | Ejemplo | Aprendes |
