@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datos generados por los ejemplos
+*.csv
+
+# Arduino / PlatformIO
+build/
+.pio/
+
+# Sistema
+.DS_Store
+Thumbs.db
