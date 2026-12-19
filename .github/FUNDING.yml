@@ -1,0 +1,9 @@
+# Botón "Sponsor" (Patrocinar) del repositorio.
+# Documentación: https://docs.github.com/es/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository
+
+github: porteritohernandez
+
+# Si te creas una cuenta en estas plataformas, quita el "#" y pon tu usuario:
+# ko_fi: tu_usuario
+# buy_me_a_coffee: tu_usuario
+# custom: ["https://www.paypal.me/tu_usuario"]

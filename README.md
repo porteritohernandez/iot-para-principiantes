@@ -74,6 +74,10 @@ Para seguir todos los ejemplos te basta con:
 - 1 microservo SG90
 - Cable USB adecuado a tu placa (¡que sirva para **datos**, no solo para cargar!)
 
+## Apoya el proyecto ❤️
+
+Este repositorio es gratuito. Si te ha ayudado, puedes apoyarlo con el botón **Sponsor** de arriba, o dándole una ⭐ para que llegue a más gente.
+
 ## Contribuir
 
 ¿Encontraste un error o quieres añadir un ejemplo? ¡Abre un *issue* o un *pull request*!
