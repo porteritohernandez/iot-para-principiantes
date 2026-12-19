@@ -7,6 +7,8 @@
 3. En **Herramientas → Placa**, elige tu modelo (por ejemplo *Arduino UNO*).
 4. En **Herramientas → Puerto**, elige el puerto que aparece al conectar la placa (`COM3` en Windows, `/dev/ttyUSB0` o `/dev/ttyACM0` en Linux, `/dev/cu.usbmodem…` en Mac).
 
+> 💡 ¿Prefieres un editor más potente? Consulta la guía [VS Code y PlatformIO](../guias/03-vscode-platformio.md).
+
 ## Cómo abrir un ejemplo
 
 Cada ejemplo está en su propia carpeta, y el archivo `.ino` se llama igual que la carpeta (el IDE de Arduino lo exige).

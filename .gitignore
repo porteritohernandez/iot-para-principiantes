@@ -10,6 +10,12 @@ venv/
 # Arduino / PlatformIO
 build/
 .pio/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+
+# Contraseñas WiFi (ver guias/03-vscode-platformio.md)
+secretos.h
 
 # Sistema
 .DS_Store

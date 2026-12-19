@@ -18,6 +18,8 @@ El ESP32 es un microcontrolador barato con **WiFi y Bluetooth**. Puedes programa
 
 > 💡 Si la subida se queda en `Connecting.....`, mantén pulsado el botón **BOOT** de la placa hasta que empiece.
 
+> 💡 ¿Prefieres VS Code? Consulta la guía [VS Code y PlatformIO](../guias/03-vscode-platformio.md).
+
 ## ⚠️ Diferencias importantes con Arduino UNO
 
 | | Arduino UNO | ESP32 |

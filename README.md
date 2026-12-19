@@ -22,6 +22,7 @@ Todo está escrito en español, con comentarios línea por línea, para que enti
 - [00 · Primeros pasos en electrónica](guias/00-primeros-pasos.md)
 - [01 · ¿Qué placa elijo?](guias/01-que-placa-elijo.md)
 - [02 · Solución de problemas comunes](guias/02-solucion-de-problemas.md)
+- [03 · Programar con VS Code y PlatformIO](guias/03-vscode-platformio.md)
 
 ### Arduino
 | # | Ejemplo | Aprendes |
